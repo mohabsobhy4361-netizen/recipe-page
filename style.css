@@ -1,0 +1,224 @@
+/* ========== 1. Fonts ========== */
+@font-face {
+  font-family: "Young Serif";
+  src: url("./assets/fonts/YoungSerif-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+.young-serif-regular {
+  font-family: "Young Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Outfit";
+  src: url("./assets/fonts/Outfit-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ========== 2. Variables ========== */
+:root {
+  /* Colors */
+  --color-white: hsl(0, 0%, 100%);
+  --color-page-bg: hsl(30, 54%, 90%);
+  --color-divider: hsl(30, 18%, 87%);
+  --color-text: hsl(30, 10%, 34%);
+  --color-title: hsl(24, 5%, 18%);
+  --color-heading: hsl(14, 45%, 36%);
+  --color-prep-title: hsl(332, 51%, 32%);
+  --color-prep-bg: hsl(330, 100%, 98%);
+
+  /* Fonts */
+  --font-heading: "Young Serif", serif;
+  --font-body: "Outfit", sans-serif;
+
+  /* Font sizes */
+  --fs-body: 16px;
+  --fs-title: 36px;
+  --fs-heading: 28px;
+  --fs-subheading: 20px;
+}
+
+/* ========== 3. Reset ========== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    /* align-items: stretch; */
+}
+
+
+
+/* ========== 4. Base ========== */
+body {
+  font-family: var(--font-body);
+  font-size: var(--font-body);
+  color: var(--color-text);
+  background-color: var(--color-white);
+}
+
+
+/* start project */
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: start;
+}
+
+.img{
+    display: block;
+    margin: 0;
+    width: 100%;
+    margin-bottom: 40px;
+}
+.simple{
+    color: var(--color-title);
+     /* font-family:var(--font-body); */
+    padding: 0 0 20px 25px;
+    line-height: 30px;
+    font-family: var(--font-heading);
+}
+.preparation {
+    line-height: 30px;
+    /* width: 80vw;
+    height: 80vh; */
+    border-radius: 20px;
+    margin-left: 20px;
+    text-align: center;
+    background-color: var(--color-prep-bg);
+}
+.preparation ul {
+    list-style-type: disc;
+    padding-left: 20px;
+    text-align: left;
+}
+
+.preparation li {
+    font-size: 10px;
+}
+ul{
+    margin-left: 30px;
+    padding: 10px;
+}
+ul li::marker{
+    color: var(--color-prep-title);
+    
+}
+ol li::marker {
+    content: counter(list-item) " .\00a0\00a0\00a0\00a0\00a0";
+}
+.li_list{
+    margin-top: 10px;
+
+}
+ol{
+    padding-left: 40px;
+    padding-top: 30px;
+   line-height: 25px;
+   
+}
+.lngredients{
+  font-family:var(--font-heading);
+  font-style: 400;
+    color: var(--color-heading);
+    font-size: 30px;
+    padding: 20px;
+    margin-top: 25px;
+}
+ul ::marker{
+    color: var(--color-heading);
+    font-weight: 700;
+}
+ ul li {
+    padding-left: 15px;
+    margin-bottom: 10px;
+ }
+ .lngredients-li li{
+    margin-bottom: 20px;
+     margin-left: 20px;
+ }
+ .lngredients-ol li {
+      margin-bottom: 20px;
+     margin-left: 20px;
+   margin-right: 50px;
+     
+ }
+
+  .lngredients-ol ::marker{
+    color: var(--color-heading);
+    
+  }
+ 
+.Preparation_Time{
+    font-size: 25px;
+    padding: 15px;
+    padding-top: 25px;
+    justify-self: start;
+    color: var(--color-prep-title);
+}
+
+hr {
+      width: 90%;
+    border: none;
+    border-top: 1px solid var(--color-divider);
+}
+.main_parint{
+   display: grid;
+   grid-template-columns: repeat(2, 1fr);
+}
+.one_list,.one_list1{
+    padding: 20px 0 0 50px;
+    margin-bottom: 10px;
+}
+.one_list1{
+    color: var(--color-heading);
+}
+.main_parint {
+    width: 80%;
+}
+@media (min-width: 650px) {
+  body {
+    background-color: var(--color-page-bg);
+    padding: 120px 20px;
+  }
+
+  main {
+    max-width: 736px;
+    margin-inline: auto;
+    background-color: var(--color-white);
+    border-radius: 20px;
+    padding: 40px;
+  }
+
+  .img {
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+
+  .content {
+    padding: 0;
+  }
+}
